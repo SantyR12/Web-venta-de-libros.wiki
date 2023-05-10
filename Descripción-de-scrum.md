@@ -1,0 +1,1 @@
+Scrum es un marco de trabajo ágil utilizado para gestionar y organizar proyectos de desarrollo de software y otros proyectos complejos. Se basa en principios de transparencia, inspección y adaptación, y se enfoca en la entrega iterativa e incremental de un producto de alta calidad.
